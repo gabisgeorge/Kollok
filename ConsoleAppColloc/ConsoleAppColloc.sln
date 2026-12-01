@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppColloc", "ConsoleAppColloc\ConsoleAppColloc.csproj", "{97136A21-2781-4320-A6BD-FEC26691AA05}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{97136A21-2781-4320-A6BD-FEC26691AA05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97136A21-2781-4320-A6BD-FEC26691AA05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97136A21-2781-4320-A6BD-FEC26691AA05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97136A21-2781-4320-A6BD-FEC26691AA05}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4669803A-49EB-464A-AE15-4B602696F521}
+	EndGlobalSection
+EndGlobal
